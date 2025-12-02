@@ -12,5 +12,8 @@ public class algo {
 	private static String saludo2 () {
 		return "hola";
 	}
+	private static String saludo3 () {
+		return "hola";
+	}
 	
 }
